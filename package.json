@@ -85,12 +85,12 @@
     "vue-i18n": "^11.4.15"
   },
   "devDependencies": {
-    "@happy-dom/global-registrator": "^20.14.6",
+    "@happy-dom/global-registrator": "^21.0.4",
     "@vitejs/plugin-vue": "^6.1.1",
     "@vue/test-utils": "^2.5.1",
     "egm96-universal": "^1.1.1",
     "flag-icons": "7.5.0",
-    "happy-dom": "^20.14.6",
+    "happy-dom": "^21.0.4",
     "opencc-js": "1.4.2",
     "prettier": "3.9.6",
     "puppeteer": "^25.16.0",
